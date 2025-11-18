@@ -1,0 +1,14 @@
+body {
+    background-color: #34f59b;
+    
+}
+
+.navigation {
+    margin: 10px;
+    
+}
+.navigation  > a {
+   color: darkgreen;
+   padding-right: 15px;
+    
+}

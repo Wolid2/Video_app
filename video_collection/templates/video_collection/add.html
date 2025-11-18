@@ -1,0 +1,25 @@
+<!-- it will extends the base template -->
+{% extends "video_collection/base.html" %}
+
+<!-- it will appear in the content block -->
+{% block content %}
+
+<!-- adding a new header  -->
+<h2>Add a New Video</h2>
+
+{% for message in messages %}
+   <li>{{ message }}</li>
+{% endfor %}
+
+
+
+<form method="POST" action="{% url 'add_video' %}">
+    {% csrf_token %}
+    {{ new_video_form }}
+    <button type="submit">Add Video</button>
+    
+
+</form>  
+
+
+{% endblock %}
